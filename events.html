@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Upcoming events | Greenway Community Trust</title>
+<meta name="description" content="Search and filter Greenway volunteering events.">
+<link rel="icon" href="images/logo-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Raleway:wght@700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a href="index.html"><picture><source media="(max-width:600px)" srcset="images/logo-icon.svg"><img class="logo" src="images/logo-standard.svg" alt="Greenway Community Trust home"></picture></a>
+<div class="tools"><a href="tel:01632960123">Call 01632 960123</a>
+<button type="button" id="textSize" aria-pressed="false">Larger text</button></div>
+</div><nav aria-label="Main"><ul class="wrap"><li><a href="index.html">Home</a></li><li><a href="about.html">Who we are</a></li><li><a href="activities.html">What we do</a></li><li><a href="events.html" aria-current="page">Events</a></li><li><a href="volunteer.html">Get involved</a></li><li><a href="contact.html">Contact</a></li></ul></nav></header>
+<main id="main">
+<section class=""><div class="wrap"><h1>Events</h1><p>Select an event for full details. Times and meeting places are in each description.</p>
+<div class="filters" role="search"><label>Search<input type="search" id="q"></label><label>Category<select id="cat"><option value="">All categories</option></select></label><label>Sort by<select id="sort"><option value="date">Date</option><option value="spaces">Most spaces</option><option value="short">Shortest</option></select></label><label class="check"><input type="checkbox" id="family"> Family friendly</label><label class="check"><input type="checkbox" id="upcoming"> Upcoming only</label></div>
+<p id="count" role="status"></p><div id="events" class="grid"><p>Loading events…</p></div>
+<noscript><p>Please call 01632 960123 for event details.</p></noscript></div></section><dialog id="modal" aria-labelledby="mTitle"><h2 id="mTitle"></h2><div id="mBody"></div><form method="dialog"><button class="btn alt">Close</button></form></dialog>
+</main>
+<footer><div class="wrap grid">
+<div><h2>Greenway Community Trust</h2><p>Protecting and restoring local green spaces since 2008.</p></div>
+<address><h2>Find us</h2>Greenway Community Hall, Mill Lane,<br>Greenfield, GW1 5GH<br><a href="tel:01632960123">01632 960123</a><br><a href="mailto:hello@greenway-community-trust.example">hello@greenway-community-trust.example</a></address>
+<div><h2>Office hours</h2><p>Monday to Friday, 9am to 4pm.<br>Events run at weekends.</p><p>Facebook and Instagram: coming soon</p></div>
+</div></footer>
+</body>
+</html>
